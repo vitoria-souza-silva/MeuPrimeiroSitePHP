@@ -1,0 +1,17 @@
+{
+  "nome": "vitoria souza da silva",
+  "idade": 25,
+  "naturalidade": "carauari",
+  "nacionalidade": "Brasil"
+},
+{
+  "nome": "beatriz santos de souza",
+  "idade": 33,
+  "naturalidade": "Carauari",
+  "nacionalidade": "Brasil"
+  "idade_filhos": [16, 10],
+  "info_filhos":["davi de souza", "daniel souza das graças", "ana sofia rodrigues da silva", "aurora rodrigues de souza", "antony rodrigues da silva", "nicolas souza tavares"]
+},
+{
+  "nome": "andré rodrigues da silva"
+}
